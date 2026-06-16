@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Choreo</string>
+    <string name="title_activity_main">Choreo</string>
+    <string name="package_name">com.jessicaburnett.choreo</string>
+    <string name="custom_url_scheme">com.jessicaburnett.choreo</string>
+</resources>
